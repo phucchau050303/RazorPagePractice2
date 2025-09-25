@@ -1,0 +1,8 @@
+A:\JRM\RazorPageExcerise2\RazorPageExcerise2\obj\Debug\net8.0\RazorPageExcerise2.csproj.AssemblyReference.cache
+A:\JRM\RazorPageExcerise2\RazorPageExcerise2\obj\Debug\net8.0\RazorPageExcerise2.GeneratedMSBuildEditorConfig.editorconfig
+A:\JRM\RazorPageExcerise2\RazorPageExcerise2\obj\Debug\net8.0\RazorPageExcerise2.AssemblyInfoInputs.cache
+A:\JRM\RazorPageExcerise2\RazorPageExcerise2\obj\Debug\net8.0\RazorPageExcerise2.AssemblyInfo.cs
+A:\JRM\RazorPageExcerise2\RazorPageExcerise2\obj\Debug\net8.0\RazorPageExcerise2.csproj.CoreCompileInputs.cache
+A:\JRM\RazorPageExcerise2\RazorPageExcerise2\obj\Debug\net8.0\RazorPageExcerise2.MvcApplicationPartsAssemblyInfo.cache
+A:\JRM\RazorPageExcerise2\RazorPageExcerise2\obj\Debug\net8.0\RazorPageExcerise2.RazorAssemblyInfo.cache
+A:\JRM\RazorPageExcerise2\RazorPageExcerise2\obj\Debug\net8.0\RazorPageExcerise2.RazorAssemblyInfo.cs
